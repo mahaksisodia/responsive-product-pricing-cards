@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compare simple, flexible plans for your growing team.">
+  <meta name="theme-color" content="#101b35">
+  <title>Plans & Pricing — Northstar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="Northstar home"><span class="brand-symbol">N</span>northstar<span class="brand-dot">.</span></a>
+      <a class="nav-link" href="#pricing">Plans & pricing <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="pricing-section" id="pricing">
+      <div class="container">
+        <div class="intro">
+          <p class="eyebrow"><span></span> SIMPLE, TRANSPARENT PRICING</p>
+          <h1>Plans that grow<br>with <span>your ambition.</span></h1>
+          <p class="intro-copy">Everything you need to do your best work. Choose a plan that fits where you are today — and where you're headed next.</p>
+
+          <div class="billing-area">
+            <div class="billing-toggle" role="group" aria-label="Choose billing period">
+              <button class="billing-button active" id="monthly" type="button" aria-pressed="true">Monthly</button>
+              <button class="billing-button" id="yearly" type="button" aria-pressed="false">Yearly <span class="save-pill">SAVE 20%</span></button>
+            </div>
+            <p class="billing-note" id="billing-note" aria-live="polite">Billed monthly. Switch to yearly and save 20%.</p>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="plan-card starter-card">
+            <div class="plan-top">
+              <div class="plan-icon starter-icon" aria-hidden="true">✳</div>
+              <p class="plan-kicker">FOR GETTING STARTED</p>
+              <h2>Starter</h2>
+              <p class="plan-description">The essentials to bring your ideas to life.</p>
+            </div>
+            <div class="price-block">
+              <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="299" data-yearly="2870">299</span></div>
+              <p class="price-unit">per month</p>
+              <p class="billing-detail">Billed monthly</p>
+            </div>
+            <a class="plan-button button-outline" href="mailto:hello@example.com?subject=Starter%20Plan">Get started <span aria-hidden="true">↗</span></a>
+            <div class="feature-divider"></div>
+            <p class="features-title">WHAT'S INCLUDED</p>
+            <ul class="feature-list">
+              <li><span>✓</span> Up to 3 active projects</li>
+              <li><span>✓</span> Basic task management</li>
+              <li><span>✓</span> 2 GB secure storage</li>
+              <li><span>✓</span> Community support</li>
+              <li><span>✓</span> Essential integrations</li>
+            </ul>
+          </article>
+
+          <article class="plan-card popular-card">
+            <div class="ribbon popular-ribbon">MOST POPULAR</div>
+            <div class="plan-top">
+              <div class="plan-icon pro-icon" aria-hidden="true">✦</div>
+              <p class="plan-kicker">FOR AMBITIOUS TEAMS</p>
+              <h2>Pro</h2>
+              <p class="plan-description">More power and flexibility for your everyday workflow.</p>
+            </div>
+            <div class="price-block">
+              <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="699" data-yearly="6710">699</span></div>
+              <p class="price-unit">per month</p>
+              <p class="billing-detail">Billed monthly</p>
+            </div>
+            <a class="plan-button button-primary" href="mailto:hello@example.com?subject=Pro%20Plan">Choose Pro <span aria-hidden="true">↗</span></a>
+            <div class="feature-divider"></div>
+            <p class="features-title">EVERYTHING IN STARTER, PLUS</p>
+            <ul class="feature-list">
+              <li><span>✓</span> Unlimited active projects</li>
+              <li><span>✓</span> Advanced analytics</li>
+              <li><span>✓</span> 50 GB secure storage</li>
+              <li><span>✓</span> Priority email support</li>
+              <li><span>✓</span> Team collaboration tools</li>
+            </ul>
+          </article>
+
+          <article class="plan-card team-card">
+            <div class="ribbon value-ribbon">BEST VALUE</div>
+            <div class="plan-top">
+              <div class="plan-icon team-icon" aria-hidden="true">⌘</div>
+              <p class="plan-kicker">FOR SCALING BUSINESS</p>
+              <h2>Team</h2>
+              <p class="plan-description">Advanced control for teams ready to scale up.</p>
+            </div>
+            <div class="price-block">
+              <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="1499" data-yearly="14390">1499</span></div>
+              <p class="price-unit">per month</p>
+              <p class="billing-detail">Billed monthly</p>
+            </div>
+            <a class="plan-button button-outline" href="mailto:hello@example.com?subject=Team%20Plan">Talk to sales <span aria-hidden="true">↗</span></a>
+            <div class="feature-divider"></div>
+            <p class="features-title">EVERYTHING IN PRO, PLUS</p>
+            <ul class="feature-list">
+              <li><span>✓</span> Unlimited team members</li>
+              <li><span>✓</span> Custom team permissions</li>
+              <li><span>✓</span> 500 GB secure storage</li>
+              <li><span>✓</span> Dedicated support</li>
+              <li><span>✓</span> Advanced security controls</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="pricing-footnote">All prices are sample amounts for this demo project. No real company pricing or subscriptions are offered.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#"><span class="brand-symbol">N</span>northstar<span class="brand-dot">.</span></a>
+      <p>Thoughtful tools for work that matters.</p>
+      <span>© <span id="year"></span> NORTHSTAR</span>
+    </div>
+  </footer>
+</body>
+</html>
